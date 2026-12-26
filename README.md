@@ -28,7 +28,7 @@ Powered by **Java** and **Apache Kafka**, the system ensures high-throughput, re
 
 Rahasak operates on a decentralized trust model while using a centralized backbone for data transport.
 
-1.  **Client Application (Java):** Handles key generation (Public/Private key pair), encryption/decryption, and UI.
+1.  **Client Application :** Handles key generation (Public/Private key pair), encryption/decryption, and UI.
 2.  **Key Exchange Phase:** Users manually exchange Public Keys offline. This establishes a "Web of Trust" without relying on a central Key Authority.
 3.  **Message Transport (Kafka):**
     - **Producers:** Encrypt messages using the recipient's Public Key and publish to a recipient's Kafka topic.
