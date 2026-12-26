@@ -17,7 +17,7 @@ Powered by **Java** and **Apache Kafka**, the system ensures high-throughput, re
 
 ## 🛠️ Tech Stack
 
-- **Language:** Java (Core logic and application)
+- **Language:** Typescript
 - **Messaging Broker:** Apache Kafka
 - **Encryption:** Asymmetric Encryption (RSA 2048/4096-bit)
 - **Build Tools:** Maven / Gradle
